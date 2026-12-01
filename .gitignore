@@ -1,0 +1,10 @@
+# Secrets, Credentials & Backups (NEVER COMMIT)
+client_secret_*.json
+*api_keys*.csv
+*backup*.json
+.env
+.env.*
+
+# Archives & Temp
+*.zip
+.DS_Store
